@@ -20,9 +20,7 @@ namespace Vending_Machine
             get { return amount; }
         }
 
-        /// <summary>
         /// Initializes the vending machine with a predefined list of products.
-        /// </summary>
         public void Initialize()
         {
             product.Add(new Snack("Oatly", 15));
