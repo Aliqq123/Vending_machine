@@ -6,9 +6,7 @@ using System.Threading.Tasks;
 
 namespace Vending_Machine
 {
-    /// <summary>
     /// Main vending machine logic: holds products, handles purchases, money insertion.
-    /// </summary>
     internal class VendingMachine
     {
         protected List<Product> product = new List<Product>();
@@ -16,9 +14,7 @@ namespace Vending_Machine
         protected List<Product> purchases = new List<Product>();
 
         private int amount;
-        /// <summary>
         /// Current amount of money inserted into the machine.
-        /// </summary>
         public int Amount
         {
             get { return amount; }
